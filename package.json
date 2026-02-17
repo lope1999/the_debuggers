@@ -10,7 +10,7 @@
   "dependencies": {
     "bootstrap": "^5.3.8",
     "lucide-react": "^0.548.0",
-    "next": "latest",
+    "next": "15.5.8",
     "react": "latest",
     "react-dom": "latest"
   },
